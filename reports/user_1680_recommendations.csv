@@ -1,0 +1,21 @@
+UserID,Model,MovieID,Title,Genres,PredictedRating,CommonLikedGenres,SimilarLikedMovies
+1680,SVD,318,"Shawshank Redemption, The (1994)",Drama,4.771915912628174,,
+1680,SVD,1204,Lawrence of Arabia (1962),Adventure|War,4.768670082092285,,
+1680,SVD,1212,"Third Man, The (1949)",Mystery|Thriller,4.764286041259766,,
+1680,SVD,913,"Maltese Falcon, The (1941)",Film-Noir|Mystery,4.739842414855957,,
+1680,SVD,1178,Paths of Glory (1957),Drama|War,4.736598968505859,,
+1680,SVD,1250,"Bridge on the River Kwai, The (1957)",Drama|War,4.716039180755615,,
+1680,SVD,1267,"Manchurian Candidate, The (1962)",Film-Noir|Thriller,4.696658134460449,,
+1680,SVD,2905,Sanjuro (1962),Action|Adventure,4.668231010437012,,
+1680,SVD,3022,"General, The (1927)",Comedy,4.6587419509887695,,
+1680,SVD,1945,On the Waterfront (1954),Crime|Drama,4.640050411224365,,
+1680,PMF,669,Aparajito (1956),Drama,4.825741767883301,Drama,Cabaret (1972); Chinatown (1974); All That Jazz (1979)
+1680,PMF,681,Clean Slate (Coup de Torchon) (1981),Crime,4.812397480010986,Crime,Mike's Murder (1984); Kika (1993); Cabaret (1972)
+1680,PMF,1178,Paths of Glory (1957),Drama|War,4.751721382141113,"Drama, War",Chinatown (1974); Cabaret (1972); Lone Star (1996)
+1680,PMF,2503,"Apple, The (Sib) (1998)",Drama,4.687463760375977,Drama,"Postman Always Rings Twice, The (1981); Mike's Murder (1984); Lone Star (1996)"
+1680,PMF,759,Maya Lin: A Strong Clear Vision (1994),Documentary,4.661882400512695,No direct genre overlap,All That Jazz (1979); Mike's Murder (1984); Chinatown (1974)
+1680,PMF,82,Antonia's Line (Antonia) (1995),Drama,4.659663200378418,Drama,Blink (1994); Out of Africa (1985); Waking the Dead (1999)
+1680,PMF,668,Pather Panchali (1955),Drama,4.659509181976318,Drama,Chinatown (1974); Waking the Dead (1999); Lone Star (1996)
+1680,PMF,3338,For All Mankind (1989),Documentary,4.652678966522217,No direct genre overlap,Chinatown (1974); Lone Star (1996); Kika (1993)
+1680,PMF,3467,Hud (1963),Drama|Western,4.623753547668457,"Drama, Western",Chinatown (1974); Cabaret (1972); Waking the Dead (1999)
+1680,PMF,1131,Jean de Florette (1986),Drama,4.60577917098999,Drama,Chinatown (1974); Lone Star (1996); Cabaret (1972)

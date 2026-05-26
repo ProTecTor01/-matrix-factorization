@@ -1,0 +1,97 @@
+factor,side,MovieID,Title,Genres,weight
+0,positive,2195,Dirty Work (1998),Comedy,0.41317424178123474
+0,positive,3598,Hamlet (2000),Drama,0.40318962931632996
+0,positive,2963,Joe the King (1999),Crime|Drama,0.39377808570861816
+0,positive,328,Tales From the Crypt Presents: Demon Knight (1995),Horror,0.38715094327926636
+0,positive,65,Bio-Dome (1996),Comedy,0.3835063576698303
+0,positive,680,Alphaville (1965),Sci-Fi,0.3636884093284607
+0,positive,3535,American Psycho (2000),Comedy|Horror|Thriller,0.3579184412956238
+0,positive,1176,"Double Life of Veronique, The (La Double Vie de Véronique) (1991)",Drama,0.3533651828765869
+0,negative,3663,Puppet Master 4 (1993),Horror|Sci-Fi|Thriller,-0.4210437536239624
+0,negative,3515,Me Myself I (2000),Comedy,-0.416253000497818
+0,negative,3664,Puppet Master 5: The Final Chapter (1994),Horror|Sci-Fi|Thriller,-0.40945225954055786
+0,negative,2629,"Love Letter, The (1999)",Comedy|Romance,-0.39331141114234924
+0,negative,107,Muppet Treasure Island (1996),Adventure|Children's|Comedy|Musical,-0.392581969499588
+0,negative,2622,"Midsummer Night's Dream, A (1999)",Comedy|Fantasy,-0.37690967321395874
+0,negative,918,Meet Me in St. Louis (1944),Musical,-0.36881422996520996
+0,negative,175,Kids (1995),Drama,-0.36110106110572815
+1,positive,2606,Idle Hands (1999),Comedy|Horror,0.5057749152183533
+1,positive,1699,"Butcher Boy, The (1998)",Drama,0.3891161382198334
+1,positive,2170,Wrongfully Accused (1998),Action|Comedy,0.37369292974472046
+1,positive,2723,Mystery Men (1999),Action|Adventure|Comedy,0.3700185716152191
+1,positive,3208,Loaded Weapon 1 (1993),Action|Comedy,0.3602622449398041
+1,positive,543,So I Married an Axe Murderer (1993),Comedy|Romance|Thriller,0.3518289625644684
+1,positive,3412,"Bear, The (1988)",Adventure,0.34861311316490173
+1,positive,2724,Runaway Bride (1999),Comedy|Romance,0.34836286306381226
+1,negative,2725,Twin Falls Idaho (1999),Drama,-0.49938467144966125
+1,negative,3535,American Psycho (2000),Comedy|Horror|Thriller,-0.477270245552063
+1,negative,1206,"Clockwork Orange, A (1971)",Sci-Fi,-0.4407462775707245
+1,negative,3328,Ghost Dog: The Way of the Samurai (1999),Crime|Drama,-0.43123310804367065
+1,negative,2862,Caligula (1980),Drama,-0.426075279712677
+1,negative,2908,Boys Don't Cry (1999),Drama,-0.4199575185775757
+1,negative,1089,Reservoir Dogs (1992),Crime|Thriller,-0.409624308347702
+1,negative,175,Kids (1995),Drama,-0.40185701847076416
+2,positive,1594,In the Company of Men (1997),Drama,0.4203793406486511
+2,positive,2073,Fandango (1985),Comedy,0.3358297348022461
+2,positive,520,Robin Hood: Men in Tights (1993),Comedy,0.3284168839454651
+2,positive,2275,Six-String Samurai (1998),Action|Adventure|Sci-Fi,0.32368800044059753
+2,positive,3754,"Adventures of Rocky and Bullwinkle, The (2000)",Animation|Children's|Comedy,0.31680357456207275
+2,positive,1320,Alien³ (1992),Action|Horror|Sci-Fi|Thriller,0.3166249096393585
+2,positive,3555,U-571 (2000),Action|Thriller,0.31374749541282654
+2,positive,2162,"NeverEnding Story II: The Next Chapter, The (1990)",Adventure|Children's|Fantasy,0.30856597423553467
+2,negative,2961,"Story of Us, The (1999)",Comedy|Drama,-0.3911808133125305
+2,negative,2864,Splendor (1999),Comedy,-0.38547518849372864
+2,negative,1035,"Sound of Music, The (1965)",Musical,-0.36331745982170105
+2,negative,265,Like Water for Chocolate (Como agua para chocolate) (1992),Drama|Romance,-0.35890233516693115
+2,negative,482,Killing Zoe (1994),Thriller,-0.3567403554916382
+2,negative,1783,Palmetto (1998),Film-Noir|Mystery|Thriller,-0.35115349292755127
+2,negative,506,Orlando (1993),Drama,-0.34720802307128906
+2,negative,2337,Velvet Goldmine (1998),Drama,-0.344816654920578
+3,positive,2091,Return from Witch Mountain (1978),Children's|Sci-Fi,0.6264079809188843
+3,positive,2384,Babe: Pig in the City (1998),Children's|Comedy,0.5867089033126831
+3,positive,3438,Teenage Mutant Ninja Turtles (1990),Action|Children's|Fantasy,0.5785639882087708
+3,positive,421,Black Beauty (1994),Adventure|Children's,0.5009221434593201
+3,positive,3213,Batman: Mask of the Phantasm (1993),Animation|Children's,0.482618510723114
+3,positive,1772,Blues Brothers 2000 (1998),Action|Comedy|Musical,0.4807887375354767
+3,positive,485,Last Action Hero (1993),Action|Comedy,0.47997552156448364
+3,positive,1232,Stalker (1979),Mystery|Sci-Fi,0.47865211963653564
+3,negative,2596,SLC Punk! (1998),Comedy|Drama,-0.4717709720134735
+3,negative,3896,"Way of the Gun, The (2000)",Crime|Thriller,-0.395668089389801
+3,negative,3707,Nine 1/2 Weeks (1986),Drama,-0.3844371438026428
+3,negative,2976,Bringing Out the Dead (1999),Drama|Horror,-0.3788761496543884
+3,negative,81,Things to Do in Denver when You're Dead (1995),Crime|Drama|Romance,-0.37833115458488464
+3,negative,2745,"Mission, The (1986)",Drama,-0.37415623664855957
+3,negative,2301,History of the World: Part I (1981),Comedy,-0.36575785279273987
+3,negative,2864,Splendor (1999),Comedy,-0.364825963973999
+4,positive,3821,Nutty Professor II: The Klumps (2000),Comedy,0.5564044117927551
+4,positive,818,"Very Brady Sequel, A (1996)",Comedy,0.5351442098617554
+4,positive,239,"Goofy Movie, A (1995)",Animation|Children's|Comedy|Romance,0.49754825234413147
+4,positive,3754,"Adventures of Rocky and Bullwinkle, The (2000)",Animation|Children's|Comedy,0.46050825715065
+4,positive,3608,Pee-wee's Big Adventure (1985),Comedy,0.46037718653678894
+4,positive,1029,Dumbo (1941),Animation|Children's|Musical,0.44956234097480774
+4,positive,2018,Bambi (1942),Animation|Children's,0.43110835552215576
+4,positive,2087,Peter Pan (1953),Animation|Children's|Fantasy|Musical,0.41974952816963196
+4,negative,81,Things to Do in Denver when You're Dead (1995),Crime|Drama|Romance,-0.5031598806381226
+4,negative,1924,Plan 9 from Outer Space (1958),Horror|Sci-Fi,-0.4582355320453644
+4,negative,2238,Seven Beauties (Pasqualino Settebellezze) (1976),Comedy|Drama,-0.45514437556266785
+4,negative,1274,Akira (1988),Adventure|Animation|Sci-Fi|Thriller,-0.43073856830596924
+4,negative,3896,"Way of the Gun, The (2000)",Crime|Thriller,-0.40984591841697693
+4,negative,2117,Nineteen Eighty-Four (1984),Drama|Sci-Fi,-0.3949316442012787
+4,negative,2551,Dead Ringers (1988),Drama|Thriller,-0.3931886851787567
+4,negative,2301,History of the World: Part I (1981),Comedy,-0.3853236734867096
+5,positive,3404,Titanic (1953),Action|Drama,0.48534929752349854
+5,positive,2660,"Thing From Another World, The (1951)",Sci-Fi,0.41683483123779297
+5,positive,3676,Eraserhead (1977),Drama|Horror,0.3838987648487091
+5,positive,1721,Titanic (1997),Drama|Romance,0.36259397864341736
+5,positive,938,Gigi (1958),Musical,0.3576476275920868
+5,positive,199,"Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les) (1964)",Drama|Musical,0.35663849115371704
+5,positive,3865,"Original Kings of Comedy, The (2000)",Comedy|Documentary,0.3529490828514099
+5,positive,920,Gone with the Wind (1939),Drama|Romance|War,0.34963932633399963
+5,negative,3125,"End of the Affair, The (1999)",Drama,-0.4698444902896881
+5,negative,2540,"Corruptor, The (1999)",Action|Crime|Drama|Thriller,-0.43601319193840027
+5,negative,3081,Sleepy Hollow (1999),Horror|Romance,-0.41411152482032776
+5,negative,3717,Gone in 60 Seconds (2000),Action|Crime,-0.4027675986289978
+5,negative,2683,Austin Powers: The Spy Who Shagged Me (1999),Comedy,-0.3929320275783539
+5,negative,3785,Scary Movie (2000),Comedy|Horror,-0.39041003584861755
+5,negative,3165,Boiling Point (1993),Action|Drama,-0.37926363945007324
+5,negative,2136,"Nutty Professor, The (1963)",Comedy,-0.3762412667274475

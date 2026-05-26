@@ -1,0 +1,21 @@
+UserID,Model,MovieID,Title,Genres,PredictedRating,CommonLikedGenres,SimilarLikedMovies
+4169,SVD,745,"Close Shave, A (1995)",Animation|Comedy|Thriller,4.6173176765441895,,
+4169,SVD,1148,"Wrong Trousers, The (1993)",Animation|Comedy,4.600716590881348,,
+4169,SVD,3022,"General, The (1927)",Comedy,4.5080246925354,,
+4169,SVD,720,Wallace & Gromit: The Best of Aardman Animation (1996),Animation,4.451549530029297,,
+4169,SVD,1223,"Grand Day Out, A (1992)",Animation|Comedy,4.426819801330566,,
+4169,SVD,3429,Creature Comforts (1990),Animation|Comedy,4.416088104248047,,
+4169,SVD,1147,When We Were Kings (1996),Documentary,4.404974460601807,,
+4169,SVD,1361,Paradise Lost: The Child Murders at Robin Hood Hills (1996),Documentary,4.404172897338867,,
+4169,SVD,2064,Roger & Me (1989),Comedy|Documentary,4.37070369720459,,
+4169,SVD,3114,Toy Story 2 (1999),Animation|Children's|Comedy,4.306629180908203,,
+4169,PMF,3338,For All Mankind (1989),Documentary,4.834075927734375,No direct genre overlap,"Trial, The (Le Procès) (1963); Wonder Boys (2000); Raisin in the Sun, A (1961)"
+4169,PMF,3022,"General, The (1927)",Comedy,4.823633670806885,Comedy,"Trial, The (Le Procès) (1963); Splendor in the Grass (1961); Raisin in the Sun, A (1961)"
+4169,PMF,116,Anne Frank Remembered (1995),Documentary,4.739779472351074,No direct genre overlap,"Story of G.I. Joe, The (1945); All Things Fair (1996); Bridges of Madison County, The (1995)"
+4169,PMF,1148,"Wrong Trousers, The (1993)",Animation|Comedy,4.6868896484375,Comedy,"Trial, The (Le Procès) (1963); Winslow Boy, The (1998); Wonder Boys (2000)"
+4169,PMF,1423,Hearts and Minds (1996),Drama,4.6682562828063965,Drama,"Winslow Boy, The (1998); Unhook the Stars (1996); Trial, The (Le Procès) (1963)"
+4169,PMF,670,"World of Apu, The (Apur Sansar) (1959)",Drama,4.634854793548584,Drama,"Winslow Boy, The (1998); Raisin in the Sun, A (1961); Trial, The (Le Procès) (1963)"
+4169,PMF,745,"Close Shave, A (1995)",Animation|Comedy|Thriller,4.6320881843566895,"Comedy, Thriller","Fire Within, The (Le Feu Follet) (1963); Wonder Boys (2000); Winslow Boy, The (1998)"
+4169,PMF,669,Aparajito (1956),Drama,4.622066974639893,Drama,"Trial, The (Le Procès) (1963); All Things Fair (1996); Story of G.I. Joe, The (1945)"
+4169,PMF,1361,Paradise Lost: The Child Murders at Robin Hood Hills (1996),Documentary,4.563854217529297,No direct genre overlap,"Story of G.I. Joe, The (1945); Trial, The (Le Procès) (1963); Natural Born Killers (1994)"
+4169,PMF,3429,Creature Comforts (1990),Animation|Comedy,4.543960094451904,Comedy,"Trial, The (Le Procès) (1963); Wonder Boys (2000); Story of G.I. Joe, The (1945)"

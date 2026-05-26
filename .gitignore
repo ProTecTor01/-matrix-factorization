@@ -67,3 +67,15 @@ $RECYCLE.BIN/
 # Windows shortcuts
 *.lnk
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated MovieLens data and large training artifacts
+data/
+processed/*.csv
+processed/*.json
+reports/*.npy
+reports/pmf_factors/*.npy

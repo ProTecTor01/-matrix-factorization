@@ -1,0 +1,21 @@
+UserID,Model,MovieID,Title,Genres,PredictedRating,CommonLikedGenres,SimilarLikedMovies
+1,SVD,318,"Shawshank Redemption, The (1994)",Drama,4.730300426483154,,
+1,SVD,2019,Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954),Action|Drama,4.714597225189209,,
+1,SVD,50,"Usual Suspects, The (1995)",Crime|Thriller,4.6836323738098145,,
+1,SVD,922,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),Film-Noir,4.666660308837891,,
+1,SVD,858,"Godfather, The (1972)",Action|Crime|Drama,4.662920951843262,,
+1,SVD,1148,"Wrong Trousers, The (1993)",Animation|Comedy,4.651215076446533,,
+1,SVD,1178,Paths of Glory (1957),Drama|War,4.626030445098877,,
+1,SVD,1212,"Third Man, The (1949)",Mystery|Thriller,4.624274730682373,,
+1,SVD,3435,Double Indemnity (1944),Crime|Film-Noir,4.624081611633301,,
+1,SVD,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),Sci-Fi|War,4.622701644897461,,
+1,PMF,318,"Shawshank Redemption, The (1994)",Drama,4.712313652038574,Drama,Schindler's List (1993); Rain Man (1988); Saving Private Ryan (1998)
+1,PMF,953,It's a Wonderful Life (1946),Drama,4.704063415527344,Drama,Cinderella (1950); Miracle on 34th Street (1947); Apollo 13 (1995)
+1,PMF,1262,"Great Escape, The (1963)",Adventure|War,4.669711589813232,"Adventure, War",Ben-Hur (1959); Saving Private Ryan (1998); Schindler's List (1993)
+1,PMF,1250,"Bridge on the River Kwai, The (1957)",Drama|War,4.639801979064941,"Drama, War",Ben-Hur (1959); Schindler's List (1993); One Flew Over the Cuckoo's Nest (1975)
+1,PMF,858,"Godfather, The (1972)",Action|Crime|Drama,4.63303279876709,"Action, Drama",One Flew Over the Cuckoo's Nest (1975); Ben-Hur (1959); Schindler's List (1993)
+1,PMF,1387,Jaws (1975),Action|Horror,4.625941276550293,Action,Saving Private Ryan (1998); Ben-Hur (1959); Back to the Future (1985)
+1,PMF,2905,Sanjuro (1962),Action|Adventure,4.617503643035889,"Action, Adventure",One Flew Over the Cuckoo's Nest (1975); Rain Man (1988); Saving Private Ryan (1998)
+1,PMF,920,Gone with the Wind (1939),Drama|Romance|War,4.605086326599121,"Drama, Romance, War","Cinderella (1950); Sound of Music, The (1965); Mary Poppins (1964)"
+1,PMF,3469,Inherit the Wind (1960),Drama,4.59502649307251,Drama,Schindler's List (1993); Ben-Hur (1959); Saving Private Ryan (1998)
+1,PMF,1198,Raiders of the Lost Ark (1981),Action|Adventure,4.5745086669921875,"Action, Adventure",Back to the Future (1985); Ben-Hur (1959); Toy Story (1995)
